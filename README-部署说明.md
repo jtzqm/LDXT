@@ -1,5 +1,8 @@
 # Wen.Workspace 录单系统 — Ubuntu 迁移部署说明 (PostgreSQL)
 
+> **注意：本仓库代码目前仅在 Windows 本地验证通过，暂未在 Ubuntu 上实际部署测试。**
+> 本说明中的 Ubuntu 部署步骤（`deploy-ubuntu.sh`、Nginx、systemd）尚未在真实 Ubuntu 服务器上跑通，首次上线前请先在测试机完整验证。
+
 ## 概述
 
 本系统从 Windows + IIS + SQL Server 迁移到 **Ubuntu + Nginx + PostgreSQL**。
