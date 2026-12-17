@@ -1,0 +1,37 @@
+# Build outputs
+bin/
+obj/
+node_modules/
+dist/
+
+# Database backups & credentials
+*.bak
+*.dump
+backups/
+CREDENTIALS.txt
+appsettings.Production.json
+
+# Secrets
+*.pfx
+*.key
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local PostgreSQL installer residue (not used by scripts; runtime lives at C:\Users\Public\pg16)
+pg-binaries.zip
+pg-setup.exe
+pgsql/
+
+# Local overrides
+.env.local
+
+# Logs
+logs/
+*.log

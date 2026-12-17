@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32922.545
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.Api", "WorkspaceManagement.Api\WorkspaceManagement.Api.csproj", "{63DFE998-4A54-4514-8886-AD66DFB2CB20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.Common", "WorkspaceManagement.Common\WorkspaceManagement.Common.csproj", "{7A0DB7BA-354C-4F55-A384-B37B604676B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.IRepository", "WorkspaceManagement.IRepository\WorkspaceManagement.IRepository.csproj", "{EA42C481-3940-47B6-9823-0B6D68A9C9BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.Models", "WorkspaceManagement.Models\WorkspaceManagement.Models.csproj", "{125A0F7A-6C2B-498B-BC04-027771D13E58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.Service", "WorkspaceManagement.Service\WorkspaceManagement.Service.csproj", "{F768BC2E-09B3-4D90-BA0A-3C2B20F84461}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkspaceManagement.SqlRepository", "WorkspaceManagement.SqlRepository\WorkspaceManagement.SqlRepository.csproj", "{B886FDA7-882B-4A1D-9C63-AA4660C4E413}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63DFE998-4A54-4514-8886-AD66DFB2CB20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63DFE998-4A54-4514-8886-AD66DFB2CB20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63DFE998-4A54-4514-8886-AD66DFB2CB20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63DFE998-4A54-4514-8886-AD66DFB2CB20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A0DB7BA-354C-4F55-A384-B37B604676B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A0DB7BA-354C-4F55-A384-B37B604676B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A0DB7BA-354C-4F55-A384-B37B604676B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A0DB7BA-354C-4F55-A384-B37B604676B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA42C481-3940-47B6-9823-0B6D68A9C9BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA42C481-3940-47B6-9823-0B6D68A9C9BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA42C481-3940-47B6-9823-0B6D68A9C9BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA42C481-3940-47B6-9823-0B6D68A9C9BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{125A0F7A-6C2B-498B-BC04-027771D13E58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{125A0F7A-6C2B-498B-BC04-027771D13E58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{125A0F7A-6C2B-498B-BC04-027771D13E58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{125A0F7A-6C2B-498B-BC04-027771D13E58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F768BC2E-09B3-4D90-BA0A-3C2B20F84461}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F768BC2E-09B3-4D90-BA0A-3C2B20F84461}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F768BC2E-09B3-4D90-BA0A-3C2B20F84461}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F768BC2E-09B3-4D90-BA0A-3C2B20F84461}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B886FDA7-882B-4A1D-9C63-AA4660C4E413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B886FDA7-882B-4A1D-9C63-AA4660C4E413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B886FDA7-882B-4A1D-9C63-AA4660C4E413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B886FDA7-882B-4A1D-9C63-AA4660C4E413}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3AFAE2D-7492-4905-A2DB-DC8BAE2FA902}
+	EndGlobalSection
+EndGlobal

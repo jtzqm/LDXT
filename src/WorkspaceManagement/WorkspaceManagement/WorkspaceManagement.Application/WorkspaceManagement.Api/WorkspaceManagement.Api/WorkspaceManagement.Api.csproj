@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16" />
+      <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
+    <PackageReference Include="NPOI" Version="2.7.7" />
+    <!-- 传递依赖 Microsoft.IdentityModel.Tokens 8.19.2 引入的 10.0.2 存在 GHSA-jhxf-6qff-p2jg 高危漏洞，显式提升到已修复的 10.0.16 -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WorkspaceManagement.Common\WorkspaceManagement.Common.csproj" />
+    <ProjectReference Include="..\WorkspaceManagement.Models\WorkspaceManagement.Models.csproj" />
+    <ProjectReference Include="..\WorkspaceManagement.Service\WorkspaceManagement.Service.csproj" />
+    <ProjectReference Include="..\WorkspaceManagement.SqlRepository\WorkspaceManagement.SqlRepository.csproj" />
+  </ItemGroup>
+
+</Project>
