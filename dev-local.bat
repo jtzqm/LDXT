@@ -159,6 +159,9 @@ exit /b 1
 
 REM ---- 2. Initialize database schema ----
 echo.
+REM Connection string is needed by the backend even when schema init is skipped.
+set "WEN_DB_CONNECTION=Host=%PGHOST%;Port=%PGPORT%;Database=%DB_NAME%;Username=%PGUSER%;Password=%WEN_DB_PASSWORD%;Pooling=true"
+
 if /i "%WEN_SKIP_SCHEMA%"=="true" (
     echo [2/6] Skipping schema init ^(WEN_SKIP_SCHEMA=true^)
     goto :schema_done
@@ -170,8 +173,6 @@ if not exist "%SQL_SCRIPT%" (
     pause
     exit /b 1
 )
-
-set "WEN_DB_CONNECTION=Host=%PGHOST%;Port=%PGPORT%;Database=%DB_NAME%;Username=%PGUSER%;Password=%WEN_DB_PASSWORD%;Pooling=true"
 
 REM Optional: apply migrations\*.sql (for databases created by an older schema)
 if /i "%WEN_RUN_MIGRATIONS%"=="true" if exist "%MIGRATION_DIR%" (
