@@ -52,6 +52,7 @@
 ├── dev-local.bat / stop-local.bat
 ├── schema-init-postgres.sql / seed-admin-postgres.sql
 ├── migrations/0002_money_numeric_indexes_audit.sql
+├── migrations/0003_align_menus_with_cloud.sql
 ├── scripts/smoke-test.sh
 ├── .env.local.example
 ├── src/WorkspaceManagement/WorkspaceManagement/...   ← 后端 .NET 10
@@ -80,10 +81,11 @@
 ```bat
 set PGPASSWORD=123456
 "C:\Users\Public\pg16\bin\psql.exe" -h 127.0.0.1 -U wen_app -d Wen.Workspace.multCompany -v ON_ERROR_STOP=1 -f migrations\0002_money_numeric_indexes_audit.sql
+"C:\Users\Public\pg16\bin\psql.exe" -h 127.0.0.1 -U wen_app -d Wen.Workspace.multCompany -v ON_ERROR_STOP=1 -f migrations\0003_align_menus_with_cloud.sql
 "C:\Users\Public\pg16\bin\psql.exe" -h 127.0.0.1 -U wen_app -d Wen.Workspace.multCompany -v ON_ERROR_STOP=1 -f schema-init-postgres.sql
 ```
 
-（或者直接设置 `WEN_RUN_MIGRATIONS=true` 后运行 `dev-local.bat`。）
+（或者直接设置 `WEN_RUN_MIGRATIONS=true` 后运行 `dev-local.bat`。若只想更新菜单，执行 `0003_align_menus_with_cloud.sql` 或重跑 `seed-admin-postgres.sql` 即可。）
 
 ### 验证
 
@@ -270,5 +272,7 @@ systemctl restart wen-api
 |---|---|---|
 | `0001_baseline` | `schema-init-postgres.sql` | 初始 20 表 + 10 视图 |
 | `0002_numeric_indexes_audit` | `migrations/0002_money_numeric_indexes_audit.sql` | 金额/比例列 `double precision → numeric`；`Tb_sys_User.TokenVersion`；`Tb_sys_OperLog`；37 个二级索引（随 schema-init 补齐） |
+| `0003_align_menus_with_cloud` | `migrations/0003_align_menus_with_cloud.sql` | 菜单树与按钮权限点对齐线上版本：一级菜单「系统配置 / 客户订单 / 数据报表 / 收支管理」，补齐「用户状态」与 38 个按钮/数据范围权限点（201~1904） |
 
 > 提示：`migrations/0002` 会先 `DROP VIEW` 再改列类型，最后需重跑 `schema-init-postgres.sql` 重建视图与索引。
+> `migrations/0003` 会重建 `tb_sys_menu` 并重置角色-菜单关联（管理员角色自动全量关联，其他自定义角色需在「角色权限」页面重新勾选保存）。

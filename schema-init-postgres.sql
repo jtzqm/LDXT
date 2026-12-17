@@ -302,6 +302,9 @@ ON CONFLICT (version) DO NOTHING;
 INSERT INTO schema_migrations (version, description)
 VALUES ('0002_numeric_indexes_audit', '金额改 numeric、补二级索引、TokenVersion、操作审计表')
 ON CONFLICT (version) DO NOTHING;
+INSERT INTO schema_migrations (version, description)
+VALUES ('0003_align_menus_with_cloud', '菜单树与按钮权限点对齐线上版本（系统配置/客户订单/数据报表/收支管理）')
+ON CONFLICT (version) DO NOTHING;
 
 -- =====================================================================
 --  VIEWS (10 views)

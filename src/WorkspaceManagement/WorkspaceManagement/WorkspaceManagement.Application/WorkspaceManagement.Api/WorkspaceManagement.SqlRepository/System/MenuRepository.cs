@@ -18,7 +18,8 @@ namespace WorkspaceManagement.SqlRepository.System
         {
             var dbContext = _context;
             {
-                return await dbContext.Menus.Where(item => ids.Contains(item.MenuId)).ToListAsync();
+                // 按 MenuId 升序返回，保证左侧导航与菜单树顺序稳定（与菜单配置顺序一致）
+                return await dbContext.Menus.Where(item => ids.Contains(item.MenuId)).OrderBy(item => item.MenuId).ToListAsync();
             }
         }
       
